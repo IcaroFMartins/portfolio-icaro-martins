@@ -1,11 +1,10 @@
-<!-- Exemplo preenchido — Autoria do modelo: Ícaro Ferreira Martins | Projeto exemplificado: DKINF (Ícaro Ferreira Martins e William Falenski) -->
+<!-- Exemplo preenchido — Autoria do modelo e do projeto exemplificado: Ícaro Ferreira Martins -->
 # DKINF — Jogo 2D de Plataforma em C
 
 ## Autoria
 | Pessoa | Responsabilidade |
 | --- | --- |
-| Ícaro Ferreira Martins | Desenvolvimento do jogo em C, estrutura de mapas, lógica e documentação |
-| William Falenski | Coautoria no desenvolvimento do jogo em C, mecânicas e integração em Raylib |
+| Ícaro Ferreira Martins | Desenvolvimento do jogo em C, estrutura de mapas, mecânicas, integração em Raylib e documentação |
 
 ## O que este projeto faz
 Implementa um jogo arcade de plataforma 2D em C utilizando Raylib, com leitura externa de mapas 30×30 em texto simples e salvamento dos melhores placares em arquivo binário.

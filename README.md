@@ -4,8 +4,7 @@
 
 | Pessoa | Responsabilidade |
 | --- | --- |
-| Ícaro Ferreira Martins | Concepção, direção de identidade pessoal, revisão de escopo, validação de licença e projetos autorais (web, Python e biblioteca) |
-| William Falenski | Coautoria no projeto acadêmico DKINF citado em destaque e nos exemplos de modelos |
+| Ícaro Ferreira Martins | Concepção, direção de identidade pessoal, revisão de escopo, validação de licença e projetos autorais (DKINF, Python, web e biblioteca) |
 | Andrews Gabriel Silvino Rodrigues | Sócio na Lastro Node (design e redes sociais da Lastro Node pertencem a ele e ficam fora deste portfólio pessoal) |
 | Agente local de código | Apoio na escrita inicial dos arquivos HTML, CSS, JavaScript e documentação conforme especificações do autor |
 

@@ -4,8 +4,7 @@
 
 | Pessoa | Responsabilidade |
 | --- | --- |
-| Ícaro Ferreira Martins | Concepção da biblioteca, definição da identidade cyber pessoal, revisão das regras de licença e exemplos autorais |
-| William Falenski | Coautoria no projeto DKINF utilizado como exemplo real nos modelos de documentação e apresentação |
+| Ícaro Ferreira Martins | Concepção da biblioteca, definição da identidade cyber pessoal, revisão das regras de licença e exemplos autorais (incluindo DKINF) |
 | Agente local de código | Implementação inicial dos demos, prompts de reconstrução e moldes reutilizáveis sob diretrizes do autor |
 
 ## Estrutura
