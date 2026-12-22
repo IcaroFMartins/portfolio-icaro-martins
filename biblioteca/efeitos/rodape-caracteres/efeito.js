@@ -1,4 +1,6 @@
-/* Rodapé de Caracteres — reconstrução autoral por Ícaro Ferreira Martins */
+/* Rodapé de Caracteres — autoria: Ícaro Ferreira Martins
+ * Item gratuito vinculado a biblioteca/licencas/LICENCA-GRATUITA-IFM.md (rascunho a aprovar).
+ */
 export function iniciarRodapeCaracteres(preEl, opcoes = {}) {
   const colunas = opcoes.colunas || 54;
   const linhas = opcoes.linhas || 5;
