@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo — Rodapé de Caracteres</title>
+  <link rel="stylesheet" href="../../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="efeito.css">
+</head>
+<body>
+  <main class="container section">
+    <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Item gratuito 01 · Demo isolada</p>
+    <h1>Rodapé de Caracteres</h1>
+    <p class="section-intro">Mova o ponteiro sobre a faixa para alterar a densidade dos caracteres. Com movimento reduzido ativo, a grade fica estática.</p>
+
+    <div class="ifm-ascii-wrap">
+      <div class="ifm-ascii-bar">
+        <span>rodape-caracteres // grade 54x5</span>
+        <button class="ifm-ascii-btn" type="button" id="btn-pausa" aria-pressed="false">Pausar</button>
+      </div>
+      <pre class="ifm-ascii-grid" id="grade-ascii" aria-label="Faixa decorativa de caracteres"></pre>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn btn-secondary btn-small" href="../../../biblioteca.html">Voltar à biblioteca</a>
+      <a class="btn btn-secondary btn-small" href="PROMPT.md">Ver PROMPT.md</a>
+      <a class="btn btn-secondary btn-small" href="MOVIMENTO.md">Ver MOVIMENTO.md</a>
+      <a class="btn btn-secondary btn-small" href="CONFERENCIA.md">Ver CONFERENCIA.md</a>
+    </div>
+  </main>
+
+  <script type="module">
+    import { iniciarRodapeCaracteres } from "./efeito.js";
+    const controle = iniciarRodapeCaracteres(document.getElementById("grade-ascii"));
+    const btn = document.getElementById("btn-pausa");
+    btn.addEventListener("click", () => {
+      const pausado = controle.alternarPausa();
+      btn.setAttribute("aria-pressed", pausado ? "true" : "false");
+      btn.textContent = pausado ? "Retomar" : "Pausar";
+    });
+  </script>
+</body>
+</html>
