@@ -1,0 +1,24 @@
+# Arquivos gerados e temporários
+dist/
+build/
+.cache/
+.tmp/
+*.log
+
+# Dependências e ferramentas locais
+node_modules/
+.firebase/
+.wrangler/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ambiente e segredos locais
+.env
+.env.*

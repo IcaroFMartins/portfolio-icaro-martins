@@ -1,0 +1,51 @@
+/* Identidade visual pessoal — Ícaro Ferreira Martins
+ * Paleta cyber pessoal: grafite, violeta principal, ciano frio de leitura e magenta contido.
+ */
+:root {
+  --bg-base: #0d0e13;
+  --bg-surface: #13151d;
+  --bg-elevated: #1a1d28;
+  --bg-terminal: #0f1118;
+
+  --border-subtle: rgba(167, 139, 250, 0.16);
+  --border-strong: rgba(167, 139, 250, 0.34);
+  --grid-line: rgba(167, 139, 250, 0.055);
+
+  --text-primary: #edeef5;
+  --text-secondary: #adb3c7;
+  --text-muted: #8b92aa;
+
+  --violet-core: #8b5cf6;
+  --violet-bright: #b49cff;
+  --violet-deep: #5b21b6;
+  --violet-soft: rgba(139, 92, 246, 0.14);
+
+  --cyan-read: #8be9fd;
+  --cyan-soft: rgba(139, 233, 253, 0.12);
+
+  --magenta-detail: #e879f9;
+  --magenta-soft: rgba(232, 121, 249, 0.14);
+
+  --focus-ring: #8be9fd;
+
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Space Grotesk", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  --container-max: 1120px;
+  --transition-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-base: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
