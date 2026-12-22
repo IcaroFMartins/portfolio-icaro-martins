@@ -573,6 +573,116 @@ h3 {
   color: var(--text-secondary);
 }
 
+/* Navegação de projetos com Superfície Reativa e inspetor DKINF com Lanterna de Camadas */
+.projects-nav-band {
+  position: relative;
+  margin-bottom: var(--space-5);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--bg-terminal);
+}
+
+.projects-surface-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+.projects-nav-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background: linear-gradient(90deg, rgba(13, 14, 19, 0.86), rgba(13, 14, 19, 0.62));
+}
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.filter-btn {
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: rgba(19, 21, 29, 0.92);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.filter-btn:hover {
+  border-color: var(--cyan-read);
+  color: var(--text-primary);
+}
+
+.filter-btn[aria-pressed="true"] {
+  background: var(--violet-deep);
+  border-color: var(--violet-core);
+  color: #ffffff;
+}
+
+.projects-status {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--cyan-read);
+}
+
+.dkinf-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.dkinf-inspector-wrap {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.dkinf-inspector {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 210px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  overflow: hidden;
+  background: var(--bg-terminal);
+}
+
+.inspector-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+[data-project-card][hidden] {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .dkinf-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Passos de processo */
 .step-num {
   font-family: var(--font-mono);

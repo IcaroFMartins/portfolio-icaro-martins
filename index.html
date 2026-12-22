@@ -116,32 +116,58 @@
           Nenhum material de cliente entra nesta página.
         </p>
 
-        <article class="card card-featured">
-          <div class="card-head">
-            <h3>DKINF — Jogo 2D em C com Raylib</h3>
-            <span class="tag tag-violet">Destaque acadêmico</span>
+        <div class="projects-nav-band" id="faixa-nav-projetos">
+          <div class="projects-surface-bg" id="projetos-superficie"></div>
+          <div class="projects-nav-content">
+            <div class="project-filters" role="group" aria-label="Filtrar projetos por tecnologia">
+              <button class="filter-btn" type="button" data-project-filter="todos" aria-pressed="true">Todos (5)</button>
+              <button class="filter-btn" type="button" data-project-filter="c-raylib" aria-pressed="false">C / Raylib (1)</button>
+              <button class="filter-btn" type="button" data-project-filter="python-cli" aria-pressed="false">Python CLI (4)</button>
+            </div>
+            <p class="projects-status" id="projetos-contador" aria-live="polite">Exibindo 5 de 5 projetos</p>
           </div>
-          <p>
-            Releitura em C de jogo arcade de plataforma construída com renderização em Raylib, mapas externos em texto e persistência binária de placar.
-          </p>
-          <div class="authorship-note">
-            <strong>Autoria:</strong> Ícaro Ferreira Martins e William Falenski.
-          </div>
-          <ul class="fact-list">
-            <li>Separação modular entre <code>indk.h</code>, <code>indk.c</code> e <code>main.c</code>, com leitura de fases 30×30 em <code>mapa1.txt</code> e <code>mapa2.txt</code>.</li>
-            <li>Movimentação por grade, física de barris com descida probabilística em escadas e perseguição de inimigos.</li>
-            <li>Fallback visual quando sprites ou áudios não existem e gravação dos melhores resultados em <code>placar.bin</code>.</li>
-          </ul>
-          <div class="card-meta">
-            <span class="tag tag-cyan">C</span>
-            <span class="tag">Raylib</span>
-            <span class="tag">Makefile</span>
-            <span class="tag">Arquivos binários</span>
+        </div>
+
+        <article class="card card-featured" data-project-card data-category="c-raylib">
+          <div class="dkinf-layout">
+            <div style="display:flex;flex-direction:column;gap:0.75rem;">
+              <div class="card-head">
+                <h3>DKINF — Jogo 2D em C com Raylib</h3>
+                <span class="tag tag-violet">Destaque acadêmico</span>
+              </div>
+              <p>
+                Releitura em C de jogo arcade de plataforma construída com renderização em Raylib, mapas externos em texto e persistência binária de placar.
+              </p>
+              <div class="authorship-note">
+                <strong>Autoria:</strong> Ícaro Ferreira Martins e William Falenski.
+              </div>
+              <ul class="fact-list">
+                <li>Separação modular entre <code>indk.h</code>, <code>indk.c</code> e <code>main.c</code>, com leitura de fases 30×30 em <code>mapa1.txt</code> e <code>mapa2.txt</code>.</li>
+                <li>Movimentação por grade, física de barris com descida probabilística em escadas e perseguição de inimigos.</li>
+                <li>Fallback visual quando sprites ou áudios não existem e gravação dos melhores resultados em <code>placar.bin</code>.</li>
+              </ul>
+              <div class="card-meta">
+                <span class="tag tag-cyan">C</span>
+                <span class="tag">Raylib</span>
+                <span class="tag">Makefile</span>
+                <span class="tag">Arquivos binários</span>
+              </div>
+            </div>
+
+            <div class="dkinf-inspector-wrap">
+              <div class="dkinf-inspector" id="dkinf-lanterna"></div>
+              <div class="inspector-bar">
+                <span>Tela do jogo ↔ matriz 30×30</span>
+                <button class="btn btn-secondary btn-small" type="button" id="dkinf-alternar-camada" aria-pressed="false">
+                  Revelar camada técnica completa
+                </button>
+              </div>
+            </div>
           </div>
         </article>
 
         <div class="grid-2">
-          <article class="card">
+          <article class="card" data-project-card data-category="python-cli">
             <div class="card-head">
               <h3>Gerador de Senhas</h3>
               <span class="tag tag-cyan">Python CLI</span>
@@ -158,7 +184,7 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-project-card data-category="python-cli">
             <div class="card-head">
               <h3>Organizador de Arquivos</h3>
               <span class="tag tag-cyan">Python CLI</span>
@@ -175,7 +201,7 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-project-card data-category="python-cli">
             <div class="card-head">
               <h3>Contador de Palavras</h3>
               <span class="tag tag-cyan">Python CLI</span>
@@ -192,7 +218,7 @@
             </div>
           </article>
 
-          <article class="card">
+          <article class="card" data-project-card data-category="python-cli">
             <div class="card-head">
               <h3>Calculadora CLI</h3>
               <span class="tag tag-cyan">Python CLI</span>
@@ -438,5 +464,6 @@
   </footer>
 
   <script src="assets/js/site.js" defer></script>
+  <script type="module" src="assets/js/projetos-efeitos.js"></script>
 </body>
 </html>
