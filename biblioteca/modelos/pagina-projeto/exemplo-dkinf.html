@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DKINF — Estudo de Projeto · Ícaro Ferreira Martins</title>
+  <link rel="stylesheet" href="../../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+</head>
+<body>
+  <main class="container section">
+    <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Modelo 03 · Exemplo preenchido · Projeto real</p>
+    <h1>DKINF organiza um jogo de plataforma em C com mapas externos e placar binário.</h1>
+    <p class="lead">Estudo técnico do jogo desenvolvido para a graduação em Ciência da Computação na UFRGS, usando Raylib para janela, texturas e áudio com fallback seguro.</p>
+
+    <div class="authorship-note" style="margin-top:1.5rem;">
+      <strong>Autoria registrada:</strong> Ícaro Ferreira Martins e William Falenski (desenvolvimento conjunto em C e integração em Raylib).
+    </div>
+
+    <div class="grid-2" style="margin-top:1.5rem;">
+      <article class="card">
+        <h2>Arquitetura e decisões</h2>
+        <ul class="fact-list">
+          <li>Divisão entre <code>indk.h</code>, <code>indk.c</code> e <code>main.c</code> para manter structs e loop principal desacoplados.</li>
+          <li>Leitura linha a linha com <code>fgets</code> em matriz 30×30 para preservar células vazias dos mapas.</li>
+          <li>Agrupamento automático de plataformas <code>Z</code> e desenho alternativo caso algum sprite ou áudio falte.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Execução e limites conhecidos</h2>
+        <p>Compilação local via <code>make && ./dkinf</code> com Raylib instalada em <code>/usr/local/include/raylib.h</code>.</p>
+        <p>Pendência atual: organizar publicação limpa do código-fonte no GitHub excluindo binários e objetos gerados.</p>
+      </article>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn btn-secondary btn-small" href="modelo.html">Abrir molde com campos</a>
+      <a class="btn btn-secondary btn-small" href="../../../biblioteca.html">Voltar à biblioteca</a>
+    </div>
+  </main>
+</body>
+</html>

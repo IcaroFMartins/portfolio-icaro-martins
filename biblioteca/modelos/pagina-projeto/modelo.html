@@ -1,0 +1,37 @@
+<!-- Modelo reutilizável: Página de Projeto — Autoria: Ícaro Ferreira Martins | Licença gratuita (rascunho a aprovar): biblioteca/licencas/LICENCA-GRATUITA-IFM.md -->
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{titulo_do_projeto} — {nome_autor}</title>
+  <link rel="stylesheet" href="{caminho_tokens_css}">
+  <link rel="stylesheet" href="{caminho_base_css}">
+</head>
+<body>
+  <main class="container section">
+    <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>{categoria_do_projeto} · {ano}</p>
+    <h1>{titulo_em_frase}</h1>
+    <p class="lead">{resumo_objetivo}</p>
+
+    <div class="authorship-note" style="margin-top:1.5rem;">
+      <strong>Autoria registrada:</strong> {lista_de_autores_e_funcoes}
+    </div>
+
+    <div class="grid-2" style="margin-top:1.5rem;">
+      <article class="card">
+        <h2>Arquitetura e decisões</h2>
+        <ul class="fact-list">
+          <li>{decisao_tecnica_1}</li>
+          <li>{decisao_tecnica_2}</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Execução e limites conhecidos</h2>
+        <p><code>{comando_execucao}</code></p>
+        <p>{limitacao_ou_proximo_passo}</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exemplo — Elemento Cyber em CSS e SVG</title>
+  <link rel="stylesheet" href="../../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+</head>
+<body>
+  <main class="container section" style="max-width:620px;">
+    <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Modelo 05 · Elemento cyber em CSS e SVG</p>
+    <aside class="terminal-card" aria-label="Status do laboratório pessoal de Ícaro Ferreira Martins">
+      <div class="terminal-bar">
+        <span class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>lab.local // ambiente controlado</span>
+      </div>
+      <div class="terminal-body">
+        <span class="term-line"><span class="term-prompt">$</span> status --ambiente</span>
+        <span class="term-line"><span class="term-key">autor:</span> Ícaro Ferreira Martins</span>
+        <span class="term-line"><span class="term-key">escopo:</span> redes, Linux e testes em VM própria</span>
+        <span class="term-line"><span class="term-key">isolamento:</span> <span class="term-accent">ativo</span></span>
+      </div>
+      <svg class="node-diagram" viewBox="0 0 360 72" role="img" aria-label="Diagrama vetorial ligando host local, VM de teste e registro">
+        <line x1="36" y1="36" x2="180" y2="24" stroke="#8b5cf6" stroke-opacity="0.6" stroke-width="1.2" />
+        <line x1="180" y1="24" x2="324" y2="44" stroke="#8be9fd" stroke-opacity="0.6" stroke-width="1.2" />
+        <circle cx="36" cy="36" r="4.5" fill="#8b5cf6" />
+        <circle cx="180" cy="24" r="4.5" fill="#8be9fd" />
+        <circle cx="324" cy="44" r="4" fill="#e879f9" />
+        <text x="18" y="60" fill="#adb3c7" font-family="monospace" font-size="10">Host local</text>
+        <text x="150" y="52" fill="#8be9fd" font-family="monospace" font-size="10">VM isolada</text>
+        <text x="286" y="64" fill="#e879f9" font-family="monospace" font-size="10">Notas</text>
+      </svg>
+    </aside>
+
+    <div class="btn-row">
+      <a class="btn btn-secondary btn-small" href="modelo.html">Abrir molde com campos</a>
+      <a class="btn btn-secondary btn-small" href="../../../biblioteca.html">Voltar à biblioteca</a>
+    </div>
+  </main>
+</body>
+</html>
