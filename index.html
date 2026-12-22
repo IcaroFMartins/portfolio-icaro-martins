@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ícaro Ferreira Martins — Desenvolvimento web, Python e laboratório cyber</title>
+  <meta name="description" content="Portfólio pessoal de Ícaro Ferreira Martins, estudante de Ciência da Computação na UFRGS em Porto Alegre. Projetos reais em C, Python e web, além da biblioteca própria de efeitos e modelos.">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Início — Ícaro Ferreira Martins">
+        <span class="brand-mark" aria-hidden="true">IFM</span>
+        <span>Ícaro F. Martins</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#trilha">Trilha web</a>
+        <a href="#processo">Processo</a>
+        <a href="#faq">Perguntas</a>
+        <a href="biblioteca.html">Biblioteca</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">
+          Movimento: ativo
+        </button>
+        <button class="menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu-movel">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <nav id="menu-movel" class="nav-mobile" data-mobile-nav aria-label="Navegação móvel">
+      <div class="container">
+        <ul>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#trilha">Trilha web</a></li>
+          <li><a href="#processo">Processo</a></li>
+          <li><a href="#faq">Perguntas</a></li>
+          <li><a href="biblioteca.html">Biblioteca própria</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo-abertura">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Porto Alegre · UFRGS · Portfólio pessoal</p>
+          <h1 id="titulo-abertura">Construo código para web, Python e estudos em laboratório próprio.</h1>
+          <p class="lead">
+            Sou Ícaro Ferreira Martins, estudante de graduação em Ciência da Computação na UFRGS.
+            Atuo em desenvolvimento web, tráfego pago e cibersegurança praticada em ambiente isolado.
+          </p>
+
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#projetos">Ver projetos reais</a>
+            <a class="btn btn-secondary" href="biblioteca.html">Explorar biblioteca</a>
+            <a class="btn btn-secondary" href="#contato">Entrar em contato</a>
+          </div>
+
+          <ul class="meta-strip" aria-label="Frentes de atuação">
+            <li class="tag tag-violet">Desenvolvimento web</li>
+            <li class="tag tag-cyan">Python e C</li>
+            <li class="tag">Tráfego pago</li>
+            <li class="tag tag-magenta">Laboratório cyber próprio</li>
+          </ul>
+        </div>
+
+        <aside class="terminal-card" aria-label="Resumo técnico do perfil">
+          <div class="terminal-bar">
+            <span class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>perfil.local // leitura pública</span>
+          </div>
+          <div class="terminal-body">
+            <span class="term-line"><span class="term-prompt">$</span> whoami</span>
+            <span class="term-line"><span class="term-key">nome:</span> Ícaro Ferreira Martins</span>
+            <span class="term-line"><span class="term-key">base:</span> Ciência da Computação · UFRGS · POA</span>
+            <span class="term-line"><span class="term-key">foco:</span> web estática, scripts Python, tráfego pago, lab</span>
+            <span class="term-line"><span class="term-key">fronteira:</span> site pessoal, separado da Lastro Node</span>
+            <span class="term-line"><span class="term-key">rastreamento:</span> <span class="term-accent">desligado</span> (sem cookies de terceiros)</span>
+          </div>
+          <svg class="node-diagram" viewBox="0 0 420 96" role="img" aria-label="Diagrama simples de nós conectando código, web, laboratório e biblioteca">
+            <line x1="48" y1="48" x2="156" y2="30" stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="1.2" />
+            <line x1="156" y1="30" x2="268" y2="62" stroke="#8be9fd" stroke-opacity="0.55" stroke-width="1.2" />
+            <line x1="268" y1="62" x2="368" y2="36" stroke="#8b5cf6" stroke-opacity="0.55" stroke-width="1.2" />
+            <line x1="156" y1="30" x2="368" y2="36" stroke="#e879f9" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4" />
+            <circle cx="48" cy="48" r="5" fill="#8b5cf6" />
+            <circle cx="156" cy="30" r="5" fill="#8be9fd" />
+            <circle cx="268" cy="62" r="5" fill="#8b5cf6" />
+            <circle cx="368" cy="36" r="4.5" fill="#e879f9" />
+            <text x="30" y="74" fill="#adb3c7" font-family="monospace" font-size="10">C / Python</text>
+            <text x="136" y="18" fill="#8be9fd" font-family="monospace" font-size="10">Web</text>
+            <text x="242" y="84" fill="#adb3c7" font-family="monospace" font-size="10">Lab local</text>
+            <text x="330" y="60" fill="#e879f9" font-family="monospace" font-size="10">Biblioteca</text>
+          </svg>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projetos" class="section" aria-labelledby="titulo-projetos">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>01 // Projetos reais</p>
+        <h2 id="titulo-projetos">Código construído e testado fora de exercício solto.</h2>
+        <p class="section-intro">
+          A lista abaixo reúne trabalhos reais de graduação e utilitários próprios em linha de comando.
+          Nenhum material de cliente entra nesta página.
+        </p>
+
+        <article class="card card-featured">
+          <div class="card-head">
+            <h3>DKINF — Jogo 2D em C com Raylib</h3>
+            <span class="tag tag-violet">Destaque acadêmico</span>
+          </div>
+          <p>
+            Releitura em C de jogo arcade de plataforma construída com renderização em Raylib, mapas externos em texto e persistência binária de placar.
+          </p>
+          <div class="authorship-note">
+            <strong>Autoria:</strong> Ícaro Ferreira Martins e William Falenski.
+          </div>
+          <ul class="fact-list">
+            <li>Separação modular entre <code>indk.h</code>, <code>indk.c</code> e <code>main.c</code>, com leitura de fases 30×30 em <code>mapa1.txt</code> e <code>mapa2.txt</code>.</li>
+            <li>Movimentação por grade, física de barris com descida probabilística em escadas e perseguição de inimigos.</li>
+            <li>Fallback visual quando sprites ou áudios não existem e gravação dos melhores resultados em <code>placar.bin</code>.</li>
+          </ul>
+          <div class="card-meta">
+            <span class="tag tag-cyan">C</span>
+            <span class="tag">Raylib</span>
+            <span class="tag">Makefile</span>
+            <span class="tag">Arquivos binários</span>
+          </div>
+        </article>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head">
+              <h3>Gerador de Senhas</h3>
+              <span class="tag tag-cyan">Python CLI</span>
+            </div>
+            <p>Utilitário de terminal que gera senhas com aleatoriedade criptográfica e classifica a força estimada.</p>
+            <ul class="fact-list">
+              <li>Usa <code>secrets</code> para sorteio seguro em vez de gerador pseudoaleatório comum.</li>
+              <li>Permite escolher tamanho, maiúsculas, números e símbolos com lógica isolada da interface.</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Python 3</span>
+              <span class="tag">secrets</span>
+              <span class="tag">Autoria: Ícaro F. Martins</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>Organizador de Arquivos</h3>
+              <span class="tag tag-cyan">Python CLI</span>
+            </div>
+            <p>Script que lê uma pasta local e distribui arquivos automaticamente em subpastas por categoria de extensão.</p>
+            <ul class="fact-list">
+              <li>Separa imagens, documentos, vídeos, áudios, compactados, códigos e outros via dicionário de regras.</li>
+              <li>Opera com <code>pathlib</code> para caminhos e <code>shutil.move</code> para movimentação segura.</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Python 3</span>
+              <span class="tag">pathlib</span>
+              <span class="tag">Autoria: Ícaro F. Martins</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>Contador de Palavras</h3>
+              <span class="tag tag-cyan">Python CLI</span>
+            </div>
+            <p>Analisador de arquivos de texto que normaliza pontuação e lista total, palavras únicas e frequência.</p>
+            <ul class="fact-list">
+              <li>Trata erro de arquivo ausente, ignora diferença entre maiúsculas e minúsculas e usa <code>collections.Counter</code>.</li>
+              <li>Separa o módulo de análise (<code>text_analyzer.py</code>) do ponto de entrada (<code>main.py</code>).</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Python 3</span>
+              <span class="tag">collections.Counter</span>
+              <span class="tag">Autoria: Ícaro F. Martins</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>Calculadora CLI</h3>
+              <span class="tag tag-cyan">Python CLI</span>
+            </div>
+            <p>Ferramenta de cálculo em linha de comando organizada para manter regras matemáticas fora da camada de entrada.</p>
+            <ul class="fact-list">
+              <li>Estrutura separada entre <code>calculator.py</code> e <code>main.py</code> para facilitar testes e expansão.</li>
+            </ul>
+            <div class="card-meta">
+              <span class="tag">Python 3</span>
+              <span class="tag">Modularização</span>
+              <span class="tag">Autoria: Ícaro F. Martins</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="boundary-box">
+          <strong>Fronteira com a Lastro Node:</strong> este portfólio reúne apenas projetos e estudos pessoais meus (ou coautorias explícitas, como DKINF). Na Lastro Node, design e redes sociais são trabalho do meu sócio Andrews Gabriel Silvino Rodrigues e não são atribuídos a mim aqui.
+        </div>
+      </div>
+    </section>
+
+    <section id="trilha" class="section" aria-labelledby="titulo-trilha">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>02 // Trilha web e laboratório</p>
+        <h2 id="titulo-trilha">Infraestrutura enxuta para publicar rápido e testar com controle.</h2>
+        <p class="section-intro">
+          Prefiro código leve, versionado desde o primeiro dia e hospedado em serviços com limites gratuitos claros.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="step-num">WEB // PUBLICAÇÃO</span>
+            <h3>GitHub, Cloudflare e Firebase</h3>
+            <p>
+              Versionamento em GitHub com histórico legível e publicação estática planejada para Cloudflare Pages ou Firebase Hosting, sem servidor ocioso nem dependência desnecessária.
+            </p>
+            <div class="card-meta">
+              <span class="tag">GitHub</span>
+              <span class="tag">Cloudflare Pages</span>
+              <span class="tag">Firebase Hosting</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="step-num">DADOS // TRÁFEGO PAGO</span>
+            <h3>Páginas rápidas e medição consciente</h3>
+            <p>
+              Estruturação técnica de páginas de destino para campanhas, organização de eventos e conferência de carregamento no celular. Qualquer medição só entra com consentimento explícito.
+            </p>
+            <div class="card-meta">
+              <span class="tag">Performance móvel</span>
+              <span class="tag">Consentimento</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <span class="step-num">SEGURANÇA // AMBIENTE LOCAL</span>
+            <h3>Cibersegurança em laboratório próprio</h3>
+            <p>
+              Prática contínua de fundamentos de rede, sistemas Linux e análise técnica em máquinas virtuais próprias, dentro de limites éticos e ambiente controlado.
+            </p>
+            <div class="card-meta">
+              <span class="tag tag-magenta">Lab isolado</span>
+              <span class="tag">Linux</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titulo-biblioteca-resumo">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>03 // Biblioteca própria</p>
+        <h2 id="titulo-biblioteca-resumo">Efeitos e modelos reconstruídos do zero para virar produto meu.</h2>
+        <p class="section-intro">
+          Mantive um catálogo próprio dentro deste site com três itens gratuitos completos, oito efeitos em vitrine leve e cinco modelos reutilizáveis com exemplos reais.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>3 itens gratuitos prontos</h3>
+            <p>Rodapé de Caracteres, Tela de Abertura IFM e Menu Camaleão, cada um com demo funcionando, prompt próprio, tabela de movimento e lista de conferência.</p>
+          </article>
+          <article class="card">
+            <h3>8 efeitos leves em vitrine</h3>
+            <p>Interações visuais reconstruídas sem bibliotecas pesadas, pausadas fora da tela e desligadas em movimento reduzido. Preço futuro a definir por mim.</p>
+          </article>
+          <article class="card">
+            <h3>5 modelos reutilizáveis</h3>
+            <p>Moldes com campos entre chaves para README com autoria, cartão de projeto, página de estudo, seção modular e elemento cyber em CSS e SVG.</p>
+          </article>
+        </div>
+
+        <div class="btn-row">
+          <a class="btn btn-primary" href="biblioteca.html">Abrir página da biblioteca</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="processo" class="section" aria-labelledby="titulo-processo">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>04 // Processo de trabalho</p>
+        <h2 id="titulo-processo">Quatro etapas curtas para sair da ideia ao código publicado.</h2>
+
+        <div class="grid-2">
+          <article class="card">
+            <span class="step-num">ETAPA 01</span>
+            <h3>Escopo escrito antes da tela</h3>
+            <p>Defino objetivo, conteúdo real, limites do projeto e autoria de cada parte antes de escrever a primeira linha de código.</p>
+          </article>
+          <article class="card">
+            <span class="step-num">ETAPA 02</span>
+            <h3>Estrutura semântica e base leve</h3>
+            <p>Construo HTML direto, CSS com variáveis organizadas e JavaScript mínimo para manter leitura rápida em qualquer tela.</p>
+          </article>
+          <article class="card">
+            <span class="step-num">ETAPA 03</span>
+            <h3>Conferência real em celular e teclado</h3>
+            <p>Verifico ausência de rolagem horizontal, foco visível, contraste de texto e desligamento de animações quando movimento reduzido está ativo.</p>
+          </article>
+          <article class="card">
+            <span class="step-num">ETAPA 04</span>
+            <h3>Revisão local antes da publicação</h3>
+            <p>Cada mudança vai em commit separado no GitHub e a publicação em Cloudflare Pages ou Firebase Hosting só ocorre após validação local.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section" aria-labelledby="titulo-faq">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>05 // Perguntas frequentes</p>
+        <h2 id="titulo-faq">Respostas diretas sobre escopo, autoria e código.</h2>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Este site faz parte da Lastro Node?</summary>
+            <div class="faq-answer">
+              Não. Este é meu portfólio pessoal, com identidade visual própria. Na Lastro Node, design e redes sociais pertencem ao meu sócio Andrews Gabriel Silvino Rodrigues.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quem desenvolveu o projeto DKINF?</summary>
+            <div class="faq-answer">
+              O DKINF foi desenvolvido em coautoria por Ícaro Ferreira Martins e William Falenski como projeto de graduação em C com Raylib.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Os itens da biblioteca já têm preço definido?</summary>
+            <div class="faq-answer">
+              Os três itens marcados como gratuitos ficam abertos para teste mediante licença própria a aprovar. Para os demais efeitos da vitrine, o preço futuro ainda está a definir por mim.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como funciona a prática de cibersegurança citada aqui?</summary>
+            <div class="faq-answer">
+              Todo teste ocorre exclusivamente em laboratório próprio e máquinas virtuais locais, com foco em aprendizado de sistemas, redes e boas práticas de defesa.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Este site coleta dados de navegação?</summary>
+            <div class="faq-answer">
+              Não há rastreadores, anúncios ou cookies de terceiros ativos. Apenas a preferência opcional de movimento reduzido pode ser salva localmente no seu navegador. Veja detalhes na <a href="privacidade.html">página de privacidade</a>.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section" aria-labelledby="titulo-contato">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>06 // Contato</p>
+        <h2 id="titulo-contato">Canais simples para falar sobre código ou projetos.</h2>
+        <p class="section-intro">
+          Sem formulários longos. Escolha um canal direto ou acompanhe o código publicado.
+        </p>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>GitHub</h3>
+            <p>Repositórios públicos, histórico de commits e documentação técnica dos projetos.</p>
+            <div class="card-meta">
+              <a class="btn btn-primary btn-small" href="https://github.com/IcaroFMartins" target="_blank" rel="noopener noreferrer">github.com/IcaroFMartins</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Contato direto</h3>
+            <p>Porto Alegre, RS · Brasil. Canal de e-mail pessoal mantido como pendente até escolha do endereço público definitivo.</p>
+            <div class="card-meta">
+              <span class="price-badge">E-mail público a definir por Ícaro</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">IFM</span>
+            <span>Ícaro Ferreira Martins</span>
+          </a>
+          <p class="lead" style="font-size:0.92rem; margin-top:0.8rem;">
+            Portfólio pessoal e biblioteca própria de efeitos e modelos reutilizáveis. Porto Alegre, RS.
+          </p>
+          <pre class="ascii-strip" data-ascii-footer aria-hidden="true"></pre>
+        </div>
+
+        <div>
+          <h3>Navegação</h3>
+          <ul class="footer-links">
+            <li><a href="#projetos">Projetos reais</a></li>
+            <li><a href="#trilha">Trilha web</a></li>
+            <li><a href="biblioteca.html">Biblioteca própria</a></li>
+            <li><a href="#processo">Processo de trabalho</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Registro</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/IcaroFMartins" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="privacidade.html">Privacidade</a></li>
+            <li><a href="#faq">Perguntas frequentes</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Autoria: Ícaro Ferreira Martins (DKINF em coautoria com William Falenski)</span>
+        <span>Sem rastreadores ativos · Movimento reduzido respeitado</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
