@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo — Menu Camaleão</title>
+  <link rel="stylesheet" href="../../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="efeito.css">
+</head>
+<body>
+  <main class="container section">
+    <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Item gratuito 03 · Demo isolada</p>
+    <h1>Menu Camaleão</h1>
+    <p class="section-intro">Alterna de cápsula compacta para painel estruturado usando grid-template-rows, foco automático no primeiro link e fechamento por Esc.</p>
+
+    <div class="card" style="padding: 2rem 1rem;">
+      <nav class="ifm-morph-shell" id="menu-camaleao" aria-label="Exemplo de menu camaleão">
+        <div class="ifm-morph-bar">
+          <span class="ifm-morph-id"><span class="ifm-morph-dot" aria-hidden="true"></span>IFM // navegação</span>
+          <button class="ifm-morph-trigger" type="button" data-morph-trigger aria-expanded="false" aria-controls="painel-camaleao">
+            Abrir menu
+          </button>
+        </div>
+        <div class="ifm-morph-panel" id="painel-camaleao" data-morph-panel>
+          <div class="ifm-morph-inner">
+            <ul class="ifm-morph-list">
+              <li><a href="#secao-projetos">Projetos reais <span class="ifm-morph-code">01</span></a></li>
+              <li><a href="#secao-trilha">Trilha web <span class="ifm-morph-code">02</span></a></li>
+              <li><a href="#secao-biblioteca">Biblioteca própria <span class="ifm-morph-code">03</span></a></li>
+              <li><a href="#secao-contato">Contato <span class="ifm-morph-code">04</span></a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn btn-secondary btn-small" href="../../../biblioteca.html">Voltar à biblioteca</a>
+      <a class="btn btn-secondary btn-small" href="PROMPT.md">Ver PROMPT.md</a>
+      <a class="btn btn-secondary btn-small" href="MOVIMENTO.md">Ver MOVIMENTO.md</a>
+      <a class="btn btn-secondary btn-small" href="CONFERENCIA.md">Ver CONFERENCIA.md</a>
+    </div>
+  </main>
+
+  <script type="module">
+    import { iniciarMenuCamaleao } from "./efeito.js";
+    iniciarMenuCamaleao(document.getElementById("menu-camaleao"));
+  </script>
+</body>
+</html>
