@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca — Efeitos e modelos reutilizáveis · Ícaro Ferreira Martins</title>
+  <meta name="description" content="Biblioteca própria de Ícaro Ferreira Martins com três itens gratuitos completos, oito efeitos leves em vitrine e cinco modelos reutilizáveis reconstruídos do zero.">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="biblioteca/efeitos/rodape-caracteres/efeito.css">
+  <link rel="stylesheet" href="biblioteca/efeitos/abertura-monograma/efeito.css">
+  <link rel="stylesheet" href="biblioteca/efeitos/menu-camaleao/efeito.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">IFM</span>
+        <span>Ícaro F. Martins</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a href="index.html">Portfólio</a>
+        <a href="#gratuitos">Gratuitos</a>
+        <a href="#vitrine">Vitrine</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#faq-biblioteca">Perguntas</a>
+        <a href="biblioteca.html" aria-current="page">Biblioteca</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false">
+          Movimento: ativo
+        </button>
+        <button class="menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu-movel-bib">
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <nav id="menu-movel-bib" class="nav-mobile" data-mobile-nav aria-label="Navegação móvel">
+      <div class="container">
+        <ul>
+          <li><a href="index.html">Voltar ao portfólio</a></li>
+          <li><a href="#gratuitos">Gratuitos em destaque</a></li>
+          <li><a href="#vitrine">Vitrine de efeitos</a></li>
+          <li><a href="#modelos">Modelos reutilizáveis</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#faq-biblioteca">Perguntas frequentes</a></li>
+          <li><a href="#contato-bib">Contato</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo-bib">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Biblioteca pessoal · Construída do zero</p>
+          <h1 id="titulo-bib">Efeitos leves e modelos próprios para adaptar ao seu código.</h1>
+          <p class="lead">
+            Feita para desenvolvedores e estudantes que querem peças reutilizáveis em HTML, CSS, SVG e JavaScript puro, acompanhadas de prompt de reconstrução, tabela de movimento e lista de conferência.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#gratuitos">Testar itens gratuitos</a>
+            <a class="btn btn-secondary" href="#vitrine">Ver 8 efeitos em vitrine</a>
+            <a class="btn btn-secondary" href="#modelos">Abrir modelos</a>
+          </div>
+          <ul class="meta-strip" aria-label="Resumo do catálogo">
+            <li class="tag tag-violet">3 gratuitos completos</li>
+            <li class="tag tag-cyan">8 efeitos em vitrine</li>
+            <li class="tag">5 modelos com exemplo real</li>
+            <li class="tag tag-magenta">Preço futuro a definir por mim</li>
+          </ul>
+        </div>
+
+        <aside class="terminal-card" aria-label="Metadados carregados do catálogo único">
+          <div class="terminal-bar">
+            <span class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>biblioteca/catalogo.json</span>
+          </div>
+          <div class="terminal-body" id="resumo-catalogo">
+            <span class="term-line"><span class="term-prompt">$</span> cat biblioteca/catalogo.json</span>
+            <span class="term-line"><span class="term-key">autoria:</span> Ícaro Ferreira Martins</span>
+            <span class="term-line"><span class="term-key">dependencias:</span> zero pacotes externos</span>
+            <span class="term-line"><span class="term-key">movimento_reduzido:</span> respeitado em todos os itens</span>
+            <span class="term-line"><span class="term-key">licenca_gratuitos:</span> <span class="term-accent">rascunho v0.2 (pendente de aprovação)</span></span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="gratuitos" class="section" aria-labelledby="titulo-gratuitos">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>01 // Gratuitos em destaque</p>
+        <h2 id="titulo-gratuitos">Três itens completos para testar antes de qualquer decisão.</h2>
+        <p class="section-intro">
+          Cada item gratuito reúne demonstração funcionando, prompt próprio de reconstrução, parâmetros de movimento escritos, lista de conferência e vínculo ao rascunho da <a href="biblioteca/licencas/LICENCA-GRATUITA-IFM.md">licença gratuita própria</a>.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-head">
+              <h3>Rodapé de Caracteres</h3>
+              <span class="tag tag-violet">Gratuito</span>
+            </div>
+            <p>Faixa de caracteres monoespaçados em grade reativa ao cursor com pausa manual e parada total em movimento reduzido.</p>
+            <div class="ifm-ascii-wrap">
+              <div class="ifm-ascii-bar">
+                <span>grade 36x4</span>
+                <button class="ifm-ascii-btn" type="button" id="bib-ascii-pausa" aria-pressed="false">Pausar</button>
+              </div>
+              <pre class="ifm-ascii-grid" id="bib-ascii-grid" aria-label="Demonstração do rodapé de caracteres"></pre>
+            </div>
+            <div class="card-meta">
+              <a class="btn btn-primary btn-small" href="biblioteca/efeitos/rodape-caracteres/demo.html">Demo isolada</a>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/rodape-caracteres/PROMPT.md">Prompt</a>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/rodape-caracteres/MOVIMENTO.md">Movimento</a>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/rodape-caracteres/CONFERENCIA.md">Conferência</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>Tela de Abertura IFM</h3>
+              <span class="tag tag-violet">Gratuito</span>
+            </div>
+            <p>Abertura curta com monograma geométrico próprio IFM, barra de progresso e botão de pular acessível por teclado.</p>
+            <div class="ifm-loader-box" id="bib-loader-box" style="min-height:190px;padding:0.8rem;">
+              <div class="ifm-loader-overlay" data-loader-overlay role="status" aria-live="polite" style="padding:0.9rem;">
+                <div class="ifm-loader-inner">
+                  <svg class="ifm-monogram" viewBox="0 0 80 80" style="width:52px;height:52px;" aria-hidden="true">
+                    <rect x="6" y="6" width="68" height="68" rx="6" fill="#13151d" stroke="#8b5cf6" stroke-width="2" />
+                    <circle cx="64" cy="16" r="3.5" fill="#e879f9" />
+                    <path d="M20 52V28M32 52V28H45M32 40H42M51 52V28L58 41L65 28V52" fill="none" stroke="#8be9fd" stroke-width="2.6" stroke-linecap="square" />
+                  </svg>
+                  <div class="ifm-progress-track"><div class="ifm-progress-bar" data-loader-bar></div></div>
+                  <div class="ifm-loader-meta"><span>IFM</span><span data-loader-pct>0%</span></div>
+                  <button class="ifm-skip-btn" type="button" data-loader-skip>Pular</button>
+                </div>
+              </div>
+              <div class="ifm-loader-content">
+                <p style="font-size:0.85rem;">Conteúdo liberado sem travar o DOM.</p>
+                <button class="btn btn-secondary btn-small" type="button" id="bib-loader-replay" style="margin-top:0.6rem;">Repetir abertura</button>
+              </div>
+            </div>
+            <div class="card-meta">
+              <a class="btn btn-primary btn-small" href="biblioteca/efeitos/abertura-monograma/demo.html">Demo isolada</a>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/abertura-monograma/PROMPT.md">Prompt</a>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/abertura-monograma/MOVIMENTO.md">Movimento</a>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/abertura-monograma/CONFERENCIA.md">Conferência</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>Menu Camaleão</h3>
+              <span class="tag tag-violet">Gratuito</span>
+            </div>
+            <p>Barra compacta que se transforma em painel de links usando <code>grid-template-rows</code>, atributo <code>inert</code> e tecla <code>Esc</code>.</p>
+            <div style="padding:0.6rem 0;">
+              <nav class="ifm-morph-shell" id="bib-morph-menu" aria-label="Demonstração do Menu Camaleão">
+                <div class="ifm-morph-bar">
+                  <span class="ifm-morph-id"><span class="ifm-morph-dot" aria-hidden="true"></span>IFM</span>
+                  <button class="ifm-morph-trigger" type="button" data-morph-trigger aria-expanded="false" aria-controls="bib-morph-panel">Abrir menu</button>
+                </div>
+                <div class="ifm-morph-panel" id="bib-morph-panel" data-morph-panel>
+                  <div class="ifm-morph-inner">
+                    <ul class="ifm-morph-list">
+                      <li><a href="#gratuitos">Gratuitos <span class="ifm-morph-code">01</span></a></li>
+                      <li><a href="#vitrine">Vitrine <span class="ifm-morph-code">02</span></a></li>
+                      <li><a href="#modelos">Modelos <span class="ifm-morph-code">03</span></a></li>
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+            </div>
+            <div class="card-meta">
+              <a class="btn btn-primary btn-small" href="biblioteca/efeitos/menu-camaleao/demo.html">Demo isolada</a>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/menu-camaleao/PROMPT.md">Prompt</a>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/menu-camaleao/MOVIMENTO.md">Movimento</a>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/menu-camaleao/CONFERENCIA.md">Conferência</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vitrine" class="section" aria-labelledby="titulo-vitrine">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>02 // Vitrine de efeitos</p>
+        <h2 id="titulo-vitrine">Oito interações reconstruídas sem biblioteca pesada.</h2>
+        <p class="section-intro">
+          Todas as demonstrações abaixo rodam localmente em SVG, CSS ou Canvas 2D, pausam quando saem da área visível e respeitam movimento reduzido. Acesso futuro com preço a definir por mim.
+        </p>
+
+        <div class="grid-2">
+          <article class="card">
+            <div class="card-head">
+              <h3>01 · Olhar Vetorial</h3>
+              <span class="price-badge">Preço a definir por mim</span>
+            </div>
+            <p>Visor geométrico cujos pontos focais acompanham o ponteiro com suavização.</p>
+            <div class="demo-stage" id="demo-olhar"></div>
+            <div class="card-meta">
+              <span class="tag tag-cyan">SVG + JS</span>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/olhar-vetorial/demo.html">Abrir demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>02 · Espiral de Cartões</h3>
+              <span class="price-badge">Preço a definir por mim</span>
+            </div>
+            <p>Cartões posicionados em hélice vertical que viram pilha alinhada em movimento reduzido.</p>
+            <div class="demo-stage" id="demo-espiral"></div>
+            <div class="demo-controls">
+              <label for="slider-espiral" class="tag">Giro</label>
+              <input class="demo-slider" id="slider-espiral" type="range" min="0" max="100" value="35">
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/espiral-cartoes/demo.html">Abrir demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>03 · Superfície Reativa</h3>
+              <span class="price-badge">Preço a definir por mim</span>
+            </div>
+            <p>Malha fluida em Canvas 2D que responde ao ponteiro e estabiliza em movimento reduzido.</p>
+            <div class="demo-stage" id="demo-superficie"></div>
+            <div class="card-meta">
+              <span class="tag tag-cyan">Canvas 2D</span>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/superficie-reativa/demo.html">Abrir demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>04 · Lanterna de Camadas</h3>
+              <span class="price-badge">Preço a definir por mim</span>
+            </div>
+            <p>Foco circular revela uma segunda camada técnica em SVG sem carregar fotos externas.</p>
+            <div class="demo-stage" id="demo-lanterna"></div>
+            <div class="card-meta">
+              <span class="tag tag-cyan">CSS clip-path</span>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/lanterna-camadas/demo.html">Abrir demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>05 · Recuo para Mosaico</h3>
+              <span class="price-badge">Preço a definir por mim</span>
+            </div>
+            <p>Quadro principal recua em escala até revelar uma grade 3×3 de projetos ao redor.</p>
+            <div class="demo-stage" id="demo-mosaico"></div>
+            <div class="demo-controls">
+              <label for="slider-mosaico" class="tag">Recuo</label>
+              <input class="demo-slider" id="slider-mosaico" type="range" min="0" max="100" value="45">
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/recuo-mosaico/demo.html">Abrir demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>06 · Órbita de Cartões</h3>
+              <span class="price-badge">Preço a definir por mim</span>
+            </div>
+            <p>Anel elíptico de cartões com pausa manual e pausa automática ao receber foco por teclado.</p>
+            <div class="demo-stage" id="demo-orbita"></div>
+            <div class="demo-controls">
+              <button class="btn btn-secondary btn-small" type="button" id="btn-orbita-pausa" aria-pressed="false">Pausar órbita</button>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/orbita-cartoes/demo.html">Abrir demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>07 · Esfera de Conexões</h3>
+              <span class="price-badge">Preço a definir por mim</span>
+            </div>
+            <p>Globo leve de pontos em Canvas 2D com arcos ligando nós, sem dependência de Three.js.</p>
+            <div class="demo-stage" id="demo-esfera"></div>
+            <div class="card-meta">
+              <span class="tag tag-cyan">Canvas 2D</span>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/esfera-conexoes/demo.html">Abrir demo</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h3>08 · Fita Dobrável</h3>
+              <span class="price-badge">Preço a definir por mim</span>
+            </div>
+            <p>Curvas senoidais empilhadas em violeta, ciano frio e detalhe central magenta contido.</p>
+            <div class="demo-stage" id="demo-fita"></div>
+            <div class="card-meta">
+              <span class="tag tag-cyan">Canvas 2D</span>
+              <a class="btn btn-secondary btn-small" href="biblioteca/efeitos/fita-dobravel/demo.html">Abrir demo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="modelos" class="section" aria-labelledby="titulo-modelos">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>03 // Modelos reutilizáveis</p>
+        <h2 id="titulo-modelos">Cinco moldes com campos entre chaves e exemplos preenchidos.</h2>
+        <p class="section-intro">
+          Todos os exemplos usam projetos reais meus — incluindo o DKINF com coautoria registrada de Ícaro Ferreira Martins e William Falenski.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>README de projeto com autoria</h3>
+            <p>Tabela de responsáveis no topo, execução local, pilha técnica, licença e pendências.</p>
+            <div class="card-meta">
+              <a class="btn btn-secondary btn-small" href="biblioteca/modelos/readme-projeto/modelo.md">Molde</a>
+              <a class="btn btn-primary btn-small" href="biblioteca/modelos/readme-projeto/exemplo-dkinf.md">Exemplo DKINF</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Cartão de projeto</h3>
+            <p>Bloco HTML com fatos técnicos, pilha e faixa explícita de autoria.</p>
+            <div class="card-meta">
+              <a class="btn btn-secondary btn-small" href="biblioteca/modelos/cartao-projeto/modelo.html">Molde</a>
+              <a class="btn btn-primary btn-small" href="biblioteca/modelos/cartao-projeto/exemplo-dkinf.html">Exemplo DKINF</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Página de projeto</h3>
+            <p>Estrutura completa de estudo técnico com arquitetura, execução e limites conhecidos.</p>
+            <div class="card-meta">
+              <a class="btn btn-secondary btn-small" href="biblioteca/modelos/pagina-projeto/modelo.html">Molde</a>
+              <a class="btn btn-primary btn-small" href="biblioteca/modelos/pagina-projeto/exemplo-dkinf.html">Exemplo DKINF</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Seção modular de site</h3>
+            <p>Cabeçalho numerado, frase curta de contexto e grade responsiva em três colunas.</p>
+            <div class="card-meta">
+              <a class="btn btn-secondary btn-small" href="biblioteca/modelos/secao-site/modelo.html">Molde</a>
+              <a class="btn btn-primary btn-small" href="biblioteca/modelos/secao-site/exemplo-trilha-web.html">Exemplo web</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Elemento cyber em CSS e SVG</h3>
+            <p>Terminal discreto acompanhado de diagrama leve de nós e fios em SVG.</p>
+            <div class="card-meta">
+              <a class="btn btn-secondary btn-small" href="biblioteca/modelos/elemento-cyber/modelo.html">Molde</a>
+              <a class="btn btn-primary btn-small" href="biblioteca/modelos/elemento-cyber/exemplo-no-fio.html">Exemplo lab</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="section" aria-labelledby="titulo-passos">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>04 // Como funciona</p>
+        <h2 id="titulo-passos">Três passos para levar um item para o seu repositório.</h2>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="step-num">PASSO 01</span>
+            <h3>Escolha e revise a licença</h3>
+            <p>Abra a demonstração isolada, confira se o item consta como gratuito no <code>catalogo.json</code> e leia as regras de atribuição.</p>
+          </article>
+          <article class="card">
+            <span class="step-num">PASSO 02</span>
+            <h3>Adapte com o prompt ou código base</h3>
+            <p>Entregue o arquivo <code>PROMPT.md</code> ao seu agente de código ou copie a lógica para ler as variáveis de cor e tipografia do seu projeto.</p>
+          </article>
+          <article class="card">
+            <span class="step-num">PASSO 03</span>
+            <h3>Valide antes de publicar</h3>
+            <p>Percorra a <code>CONFERENCIA.md</code> verificando largura no celular, foco por teclado, contraste e comportamento em movimento reduzido.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titulo-entrega">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>05 // O que cada item entrega</p>
+        <h2 id="titulo-entrega">Estrutura previsível em cada pasta da biblioteca.</h2>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Nos três itens gratuitos completos</h3>
+            <ul class="fact-list">
+              <li><code>demo.html</code> rodando de forma independente em servidor local.</li>
+              <li><code>efeito.css</code> e <code>efeito.js</code> sem dependências externas.</li>
+              <li><code>PROMPT.md</code> com perguntas prévias e especificação autoral.</li>
+              <li><code>MOVIMENTO.md</code> com durações, curvas e modo reduzido.</li>
+              <li><code>CONFERENCIA.md</code> com critérios objetivos de revisão.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Nos itens de vitrine e produto futuro</h3>
+            <ul class="fact-list">
+              <li>Demonstração funcional leve já visível nesta página e em pasta própria.</li>
+              <li>Pacote completo de prompt, parâmetros e licença comercial em preparação.</li>
+              <li>Valor comercial futuro: <strong>preço a definir por mim</strong>.</li>
+              <li>Sem lista de e-mail ativa ou cobrança antes de aprovação e política definida.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq-biblioteca" class="section" aria-labelledby="titulo-faq-bib">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>06 // Perguntas frequentes</p>
+        <h2 id="titulo-faq-bib">Dúvidas rápidas sobre uso, código e licença.</h2>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Os efeitos usam código copiado de alguma biblioteca pronta?</summary>
+            <div class="faq-answer">
+              Não. Cada efeito, demonstração, texto, prompt e modelo foi escrito do zero para esta biblioteca, sem copiar código, fonte, logotipo ou asset de terceiros.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Qual é o preço dos efeitos da vitrine?</summary>
+            <div class="faq-answer">
+              Preço a definir por mim. Enquanto a versão comercial não é fechada, apenas os três itens marcados no catálogo como gratuitos ficam disponíveis para teste mediante aprovação final da licença própria.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Preciso instalar React, GSAP ou Three.js para testar?</summary>
+            <div class="faq-answer">
+              Não. Toda a biblioteca roda em HTML, CSS, SVG e JavaScript modular puro. O prompt de reconstrução orienta como adaptar o código para a pilha que você já usa.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>O que acontece quando o usuário ativa movimento reduzido?</summary>
+            <div class="faq-answer">
+              Todos os efeitos desligam ciclos contínuos e transições longas, exibindo um estado legível ou alinhamento linear, tanto pelo sistema operacional quanto pelo botão no cabeçalho.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato-bib" class="section" aria-labelledby="titulo-contato-bib">
+      <div class="container">
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>07 // Contato</p>
+        <h2 id="titulo-contato-bib">Acompanhe a evolução da biblioteca pelo repositório.</h2>
+        <p class="section-intro">
+          Sem captura de e-mail ativa nesta versão local. Código, catálogo e licença ficam versionados no GitHub.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://github.com/IcaroFMartins" target="_blank" rel="noopener noreferrer">github.com/IcaroFMartins</a>
+          <a class="btn btn-secondary" href="index.html">Voltar ao portfólio</a>
+          <a class="btn btn-secondary" href="privacidade.html">Privacidade</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>Biblioteca pessoal de Ícaro Ferreira Martins · Preço futuro a definir por mim</span>
+        <span><a href="biblioteca/catalogo.json">catalogo.json</a> · <a href="biblioteca/licencas/LICENCA-GRATUITA-IFM.md">rascunho de licença</a> · <a href="privacidade.html">privacidade</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+  <script type="module" src="assets/js/biblioteca.js"></script>
+</body>
+</html>
