@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo — Recuo para Mosaico</title>
+  <link rel="stylesheet" href="../../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+</head>
+<body>
+  <main class="container section">
+    <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Vitrine 05 · Preço a definir por mim</p>
+    <h1>Recuo para Mosaico</h1>
+    <p class="section-intro">Arraste o controle para recuar do quadro central até revelar toda a grade 3×3.</p>
+    <div class="demo-stage demo-stage-tall" id="palco"></div>
+    <div class="demo-controls" style="margin-top:1rem;">
+      <label for="recuo" class="tag">Distância da câmera</label>
+      <input class="demo-slider" id="recuo" type="range" min="0" max="100" value="45">
+    </div>
+    <div class="btn-row"><a class="btn btn-secondary btn-small" href="../../../biblioteca.html">Voltar à biblioteca</a></div>
+  </main>
+  <script type="module">
+    import { montarRecuoMosaico } from "./efeito.js";
+    montarRecuoMosaico(document.getElementById("palco"), document.getElementById("recuo"));
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo — Fita Dobrável</title>
+  <link rel="stylesheet" href="../../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+</head>
+<body>
+  <main class="container section">
+    <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Vitrine 08 · Preço a definir por mim</p>
+    <h1>Fita Dobrável</h1>
+    <p class="section-intro">Curvas senoidais empilhadas em violeta, ciano frio e traço central magenta contido.</p>
+    <div class="demo-stage demo-stage-tall" id="palco"></div>
+    <div class="btn-row"><a class="btn btn-secondary btn-small" href="../../../biblioteca.html">Voltar à biblioteca</a></div>
+  </main>
+  <script type="module">
+    import { montarFitaDobravel } from "./efeito.js";
+    montarFitaDobravel(document.getElementById("palco"));
+  </script>
+</body>
+</html>

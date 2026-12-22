@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo — Espiral de Cartões</title>
+  <link rel="stylesheet" href="../../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+</head>
+<body>
+  <main class="container section">
+    <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>Vitrine 02 · Preço a definir por mim</p>
+    <h1>Espiral de Cartões</h1>
+    <p class="section-intro">Use o controle abaixo para girar os cartões em hélice. Em movimento reduzido, a pilha fica alinhada em coluna.</p>
+    <div class="demo-stage demo-stage-tall" id="palco"></div>
+    <div class="demo-controls" style="margin-top:1rem;">
+      <label for="giro" class="tag">Rotação da hélice</label>
+      <input class="demo-slider" id="giro" type="range" min="0" max="100" value="35">
+    </div>
+    <div class="btn-row"><a class="btn btn-secondary btn-small" href="../../../biblioteca.html">Voltar à biblioteca</a></div>
+  </main>
+  <script type="module">
+    import { montarEspiralCartoes } from "./efeito.js";
+    montarEspiralCartoes(document.getElementById("palco"), document.getElementById("giro"));
+  </script>
+</body>
+</html>
